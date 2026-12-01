@@ -66,5 +66,5 @@ bool run_2026_day01()
 	writefln("    Part 1 + Part 2 (combined solve): %s ms", float((end_time - pt1_start).total!"usecs") / 1000);
 	writefln("    Total: %s ms", float((end_time - start_time).total!"usecs") / 1000);
 
-	return 0;
+	return true;
 }
