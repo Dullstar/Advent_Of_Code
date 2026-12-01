@@ -1,5 +1,5 @@
 MIN_YEAR = 2015
-MAX_YEAR = 2025
+MAX_YEAR = 2026
 
 import os.path
 # import time

@@ -9,8 +9,9 @@ import year2022;
 import year2023;
 import year2024;
 import year2025;
+import year2026;
 
-const int MAX_YEAR = 2025;
+const int MAX_YEAR = 2026;
 const int MIN_YEAR = 2015;
 
 struct Day
@@ -65,6 +66,9 @@ bool run_day(Day day)
 			break;
 		case 2025:
 			res = run_day_2025(day.day);
+			break;
+		case 2026:
+			res = run_day_2026(day.day);
 			break;
 		default: break;
 		}
