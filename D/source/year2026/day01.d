@@ -11,7 +11,6 @@ import std.string;
 import std.exception;
 
 import input;
-import year2023.day10;
 
 int[] parse_input()
 {
