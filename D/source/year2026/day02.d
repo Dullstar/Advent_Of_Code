@@ -58,7 +58,6 @@ int part_2(int[] input)
 	// Start value of 1 ccounts for starting on red, as the first red will contribute 6 instead of 5.
 	// If red is missing, it should cancel out [untested, not relevant in my input or any of the provided test cases]
 	int dist = 1;
-	int correction = 0;
 	int last_nonzero;
 	for (int i = 1; i < 6; ++i)
 	{
@@ -68,7 +67,6 @@ int part_2(int[] input)
 	{
 		dist += 6 * (counts[ORDER[i]]) - 1;
 	}
-	dist -= correction;
 	return dist;
 }
 
