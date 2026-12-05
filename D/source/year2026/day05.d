@@ -180,5 +180,5 @@ bool run_2026_day05()
 	writefln("    Part 2: %s ms", float((end_time - pt2_start).total!"usecs") / 1000);
 	writefln("    Total: %s ms", float((end_time - start_time).total!"usecs") / 1000);
 
-	return 0;
+	return true;
 }
